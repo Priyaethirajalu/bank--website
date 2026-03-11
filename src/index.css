@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#F4F7FB] text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+  }
+  
+  .premium-shadow {
+    @apply shadow-[0_2px_10px_-3px_rgba(6,81,237,0.1),0_10px_20px_-2px_rgba(6,81,237,0.05)];
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)];
+  }
+}
